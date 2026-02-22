@@ -1,0 +1,168 @@
+*,
+*::after,
+*::before {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Inter", sans-serif;
+    background-color: #E7DFD8;
+    color: #101010;
+}
+
+section {
+    padding: 100px 0;
+}
+
+img {
+    max-width: 518px;
+    width: 100%;
+    display: block
+}
+
+.container {
+    max-width: 1280px;
+    width: 100%;
+    padding: 0 80px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+}
+
+.maus-wrapper {
+    max-width: 494px;
+    width: 100%;
+}
+
+.maus-adventure {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-bottom: 28px;
+}
+
+.maus-adventure span {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 74px;
+    height: 74px;
+    background-color: #B99FEA;
+    border-radius: 50%;
+}
+
+.maus-title {
+    margin-bottom: 30px;
+}
+
+.maus-text {
+    margin-bottom: 35px;
+    text-shadow: 0 4px 4px rgb(0, 0, 0, 0.25);
+}
+
+.maus-button {
+    background-color: #B99FEA;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+}
+
+.koko-adventures {
+    max-width: 1280;
+    width: 100%;
+    padding: 0 80px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    flex-direction: row-reverse;
+    gap: 24px;
+}
+
+.koko-wrapper {
+    max-width: 494px;
+    width: 100%;
+}
+
+.koko-adventure {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-bottom: 28px;
+}
+
+.koko-adventures span {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 74px;
+    height: 74px;
+    background-color: #EBA789;
+    border-radius: 50%;
+}
+
+.koko-title {
+    margin-bottom: 30px;
+}
+
+.koko-text {
+    margin-bottom: 35px;
+    text-shadow: 0 4px 4px rgb(0, 0, 0, 0.25);
+}
+
+.koko-button {
+    background-color: #EBA789;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+}
+
+.Moana-adventures {
+    max-width: 1280px;
+    width: 100%;
+    padding: 0 80px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+}
+
+.Moana-wrapper {
+    max-width: 494px;
+    width: 100%;
+}
+
+.Moana-adventure {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-bottom: 28px;
+}
+
+.Moana-adventure span {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 74px;
+    height: 74px;
+    background-color: #96DBC6;
+    border-radius: 50%;
+}
+
+.Moana-title {
+    margin-bottom: 30px;
+}
+
+.Moana-text {
+    margin-bottom: 35px;
+    text-shadow: 0 4px 4px rgb(0, 0, 0, 0.25);
+}
+
+.Moana-button {
+    background-color: #96DBC6;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+}
